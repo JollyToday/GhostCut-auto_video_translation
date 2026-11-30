@@ -2,7 +2,7 @@
 title: Weydub Pro Subtitle Removal
 sdk: static
 app_file: index.html
-short_description: Remove burned-in captions from an authorized MP4, full frame.
+short_description: Remove burned-in captions from an authorized MP4, full frame
 colorFrom: indigo
 colorTo: blue
 ---
